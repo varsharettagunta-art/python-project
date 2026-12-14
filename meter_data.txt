@@ -1,0 +1,5 @@
+Meter Details
+
+AP12345 - Ravi - Active
+AP12346 - Kumar - Active
+AP12347 - Suresh - Active

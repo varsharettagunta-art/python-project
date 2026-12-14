@@ -1,0 +1,13 @@
+Electricity Board Records
+
+Consumer ID: 1001
+Name: Ravi
+Meter Number: AP12345
+Units: 150
+Bill Amount: 750
+
+Consumer ID: 1002
+Name: Kumar
+Meter Number: AP12346
+Units: 250
+Bill Amount: 1250
